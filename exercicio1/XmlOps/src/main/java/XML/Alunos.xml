@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<lista_alunos>
+    <aluno id="1" nome="Alexandre " ra="a1020129 1029"/>
+    <aluno id="2" nome="Flavia " ra="RA06978">
+        <disciplinas>
+            <disciplina>
+                <nome>Sistemas Operacionais</nome>
+                <codigo>SO</codigo>
+            </disciplina>
+            <disciplina>
+                <nome>Redes de computadores</nome>
+                <codigo>RED</codigo>
+            </disciplina>
+            <disciplina>
+                <nome>Programacao OO</nome>
+                <codigo>POO</codigo>
+            </disciplina>
+            <disciplina>
+                <nome>Java X</nome>
+                <codigo>EJB</codigo>
+            </disciplina>
+        </disciplinas>
+    </aluno>
+    <aluno id="3" nome="Maria " ra="RA72411">
+        <disciplinas>
+            <disciplina>
+                <nome>Topicos em CC</nome>
+                <codigo>TCC</codigo>
+            </disciplina>
+        </disciplinas>
+    </aluno>
+    <aluno id="4" nome="Luana " ra="RA43270">
+        <disciplinas>
+            <disciplina>
+                <nome>Processo de Sw</nome>
+                <codigo>PRO</codigo>
+            </disciplina>
+            <disciplina>
+                <nome>Qualidade de Sw</nome>
+                <codigo>QUA</codigo>
+            </disciplina>
+            <disciplina>
+                <nome>Redes de computadores</nome>
+                <codigo>RED</codigo>
+            </disciplina>
+            <disciplina>
+                <nome>Algoritmos</nome>
+                <codigo>ALG</codigo>
+            </disciplina>
+            <disciplina>
+                <nome>Estrutura de dados</nome>
+                <codigo>EST</codigo>
+            </disciplina>
+        </disciplinas>
+    </aluno>
+    <aluno id="5" nome="Pedro " ra="RA63727">
+        <disciplinas>
+            <disciplina>
+                <nome>Banco de dados 1</nome>
+                <codigo>BD1</codigo>
+            </disciplina>
+            <disciplina>
+                <nome>Banco de dados 2</nome>
+                <codigo>BD2</codigo>
+            </disciplina>
+            <disciplina>
+                <nome>Analise de algoritmos</nome>
+                <codigo>ALG2</codigo>
+            </disciplina>
+            <disciplina>
+                <nome>Teoria da computacao</nome>
+                <codigo>TEOPC</codigo>
+            </disciplina>
+        </disciplinas>
+    </aluno>
+</lista_alunos>
