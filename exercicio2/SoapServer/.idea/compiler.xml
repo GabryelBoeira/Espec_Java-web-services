@@ -12,7 +12,7 @@
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
-      <module name="SoapServer" options="-endorseddirs $PROJECT_DIR$/target/endorsed" />
+      <module name="SoapServer" options="-endorseddirs /home/gabryelboeira/Documentos/github-projetos/espec_web_services/exercicio2/SoapServer/target/endorsed" />
     </option>
   </component>
 </project>
