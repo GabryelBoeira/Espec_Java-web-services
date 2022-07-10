@@ -24,3 +24,7 @@ hs_err_pid*
 /exercicio2/SoapServer/target/
 /exercicio2/SoapClient/target/
 /exercicio3/api_rest/RestProvider/target/
+/exercicio5/api_rest/RestInterface/target/
+/exercicio5/api_rest/RestRequester/target/
+/exercicio5/RestInterface/target/
+/exercicio5/RestRequester/target/
